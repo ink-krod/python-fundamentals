@@ -12,4 +12,4 @@ Nothing fancy or structured here—think of this repo as a digital notebook full
 * Simple 2D games and financial tools
 
 ## Credits
-* Learning the ropes with [Aprende a Programar]([https://youtube.com](https://youtube.com/playlist?list=PL5YuOOJ-FGGjAvcJcU5vMfVoc4S7sKvcm&si=lbo0XKkEGHTs76E7)) on YouTube.
+* Learning the ropes with [Aprende a Programar] ([https://youtube.com](https://youtube.com/playlist?list=PL5YuOOJ-FGGjAvcJcU5vMfVoc4S7sKvcm&si=lbo0XKkEGHTs76E7)) on YouTube.
